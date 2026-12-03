@@ -79,6 +79,10 @@
               <h2>MOBILE FIRST WEB</h2>
               <ProjectsSection :projects="currentVersion.content.projects.filter(project => project.kind === 'web')" />
             </section>
+            <section v-if="currentVersion.content.projects.some(project => project.kind === 'desktop')" class="projects">
+              <h2>DESKTOP APPS</h2>
+              <ProjectsSection :projects="currentVersion.content.projects.filter(project => project.kind === 'desktop')" />
+            </section>
           </template>
 
           <section v-if="currentVersion.sections.skills" class="skills">

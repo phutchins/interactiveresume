@@ -294,6 +294,20 @@ export const resumeContent: Content = {
       description: 'Built a game that teaches players to coach 5v5 flag football.',
       links: [{ label: 'Play at sidelineiq.live', url: 'https://sidelineiq.live/play/' }],
     },
+    {
+      name: 'MeetingMinder',
+      kind: 'desktop',
+      platform: 'macOS | Swift | SwiftUI | In beta',
+      description: 'Built a menu bar app that reads Calendar.app events, shows full-screen meeting alerts, detects video call links, and uses a StoreKit freemium model.',
+      links: [],
+    },
+    {
+      name: 'Clean Slate',
+      kind: 'desktop',
+      platform: 'macOS | SwiftUI | Core Data | React Native | Node.js | Unpublished',
+      description: 'Built a daily-reset todo app for macOS with a React Native companion app and a Node sync server.',
+      links: [],
+    },
   ],
   skills: [
     {

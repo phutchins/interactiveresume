@@ -83,7 +83,7 @@ export interface Profile {
 
 export interface Project {
   name: string
-  kind: 'mobile' | 'web'
+  kind: 'mobile' | 'web' | 'desktop'
   platform: string
   description: string
   links: { label: string; url: string }[]
