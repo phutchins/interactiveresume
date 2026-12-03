@@ -33,7 +33,9 @@ test('default resume renders current work, portfolio, education, and the approve
   for (const text of ['Creative Glu', 'IPC - Interplanetary Consensus', 'DFM Data Corp., Inc.',
     'May 2026 - Present', 'May 2025 - April 2026', 'October 2023 - May 2025',
     'March 2020 - June 2020', 'outside business hours', 'Android | Unpublished',
-    'Limited project experience', 'no degree.', 'MacroTracker by Reciplan', 'Paper Games Retro']) {
+    'Limited project experience', 'no degree.', 'MacroTracker by Reciplan', 'Paper Games Retro',
+    'Joker &amp; Tile', 'My Wife', 'MyCloset', 'In beta', 'Pencil', 'Doodlebound', 'Sideline IQ',
+    'DESKTOP APPS', 'MeetingMinder', 'Clean Slate']) {
     assert.ok(html.includes(text), `Missing approved content: ${text}`)
   }
   assert.ok(!html.includes('STRENGTHS'))
@@ -61,6 +63,7 @@ test('every section receives the selected version content instead of hardcoded d
       projects: [
         { name: 'Custom Mobile', kind: 'mobile', platform: 'Test', description: 'Mobile description', links: [] },
         { name: 'Custom Web', kind: 'web', platform: 'Test', description: 'Web description', links: [] },
+        { name: 'Custom Desktop', kind: 'desktop', platform: 'Test', description: 'Desktop description', links: [] },
       ],
       skills: [{ name: 'Custom Category', skills: ['Custom Skill'] }],
       strengths: [{ title: 'Custom Strength', description: 'Strength description' }],
@@ -70,7 +73,7 @@ test('every section receives the selected version content instead of hardcoded d
   }
   const html = await render('/?version=test')
   for (const text of ['TEST PERSON', '/test.pdf', 'Version-specific summary', 'Custom Employer',
-    'Custom Mobile', 'Custom Web', 'Custom Skill', 'Custom Strength', 'Custom School', 'Custom Advisory']) {
+    'Custom Mobile', 'Custom Web', 'Custom Desktop', 'Custom Skill', 'Custom Strength', 'Custom School', 'Custom Advisory']) {
     assert.ok(html.includes(text), `Version content not rendered: ${text}`)
   }
   for (const text of ['Creative Glu', 'MacroTracker', 'Southern Polytechnic', 'Verady']) {
@@ -86,7 +89,7 @@ test('all version section visibility flags are respected', async () => {
   }
   const html = await render('/?version=hidden')
   assert.ok(html.includes('TEST PERSON'))
-  for (const text of ['Version-specific summary', 'Custom Employer', 'Custom Mobile', 'Custom Web',
+  for (const text of ['Version-specific summary', 'Custom Employer', 'Custom Mobile', 'Custom Web', 'Custom Desktop',
     'Custom Skill', 'Custom Strength', 'Custom School', 'Custom Advisory']) {
     assert.ok(!html.includes(text), `Hidden section still renders: ${text}`)
   }

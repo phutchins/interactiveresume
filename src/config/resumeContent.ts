@@ -52,7 +52,7 @@ export const resumeContent: Content = {
         'Bootstrapped a product and project management SaaS platform from concept to alpha with paying customers.',
         'Defined product direction, pricing, go-to-market strategy, and early sales efforts.',
       ],
-      technologies: ['Product Management', 'SaaS', 'Startup Leadership'],
+      technologies: ['Product Management', 'SaaS', 'Startup Leadership', 'Next.js', 'Convex', 'Expo'],
     },
     {
       id: 'ipc',
@@ -206,18 +206,33 @@ export const resumeContent: Content = {
     {
       name: 'MacroTracker by Reciplan',
       kind: 'mobile',
-      platform: 'iOS | AI-powered nutrition tracking',
+      platform: 'iOS | Android | AI-powered nutrition tracking',
       description: 'Built a nutrition and weight-trend app with offline-first logging, barcode scanning, and AI-assisted meal estimates from photos, text, and voice.',
-      links: [{ label: 'App Store', url: 'https://apps.apple.com/us/app/macrotracker-by-reciplan/id6792424574' }],
+      links: [
+        { label: 'App Store', url: 'https://apps.apple.com/us/app/macrotracker-by-reciplan/id6792424574' },
+        { label: 'Google Play', url: 'https://play.google.com/store/apps/details?id=com.phutchins.macrotracker' },
+      ],
     },
     {
       name: 'NeighborLink',
       kind: 'mobile',
-      platform: 'iOS | React Native | Next.js',
+      platform: 'iOS | Android | React Native | Next.js',
       description: 'Built a community management platform with mobile and web experiences for announcements, discussions, events, documents, and resident coordination.',
       links: [
         { label: 'App Store', url: 'https://apps.apple.com/us/app/neighborlink/id6755496606' },
+        { label: 'Google Play', url: 'https://play.google.com/store/apps/details?id=io.hutchins.neighborlink' },
         { label: 'Website', url: 'https://neighborlink.space' },
+      ],
+    },
+    {
+      name: 'Joker & Tile',
+      kind: 'mobile',
+      platform: 'iOS | Android | Web | American Mahjong',
+      description: 'Built an American Mahjong game with a full rules engine, computer opponents, an in-game coach, and guided lessons.',
+      links: [
+        { label: 'App Store', url: 'https://apps.apple.com/us/app/joker-tile/id6840671916' },
+        { label: 'Google Play', url: 'https://play.google.com/store/apps/details?id=pro.reciplan.mahjong' },
+        { label: 'Play on the web', url: 'https://mahjong.reciplan.pro/' },
       ],
     },
     {
@@ -226,6 +241,20 @@ export const resumeContent: Content = {
       platform: 'iOS | Offline mobile games',
       description: 'Built and published an offline game collection with computer opponents, local multiplayer, and in-app purchases.',
       links: [{ label: 'App Store', url: 'https://apps.apple.com/us/app/paper-games-retro/id6748354859' }],
+    },
+    {
+      name: 'My Wife',
+      kind: 'mobile',
+      platform: 'Expo | iOS, Android, and web | AI coaching',
+      description: 'Built an AI coach app that suggests a thoughtful gesture to make each day.',
+      links: [{ label: 'mywife.reciplan.pro', url: 'https://mywife.reciplan.pro/' }],
+    },
+    {
+      name: 'MyCloset',
+      kind: 'mobile',
+      platform: 'Expo | API backend | In beta',
+      description: 'Built a wardrobe manager that imports clothes from photos, suggests outfits, and identifies the pieces still missing from your closet.',
+      links: [],
     },
     {
       name: 'Android Productivity App',
@@ -240,6 +269,44 @@ export const resumeContent: Content = {
       platform: 'Mobile-first meal planning web application',
       description: 'Designed, built, and deployed a meal planning web application as a solo full-stack project.',
       links: [{ label: 'reciplan.pro', url: 'https://reciplan.pro' }],
+    },
+    {
+      name: 'Pencil',
+      kind: 'web',
+      platform: 'Next.js | Convex | Expo',
+      description: "Built Pencil Ink's AI product and project management app, with a web application and an Expo mobile client.",
+      links: [
+        { label: 'pencil.ink', url: 'https://pencil.ink/' },
+        { label: 'Open the app', url: 'https://app.pencil.ink' },
+      ],
+    },
+    {
+      name: 'Doodlebound',
+      kind: 'web',
+      platform: 'Next.js | Prisma | Claude',
+      description: 'Built a service that generates personalized AI coloring and activity books, then prints and mails them through the Lulu Print API.',
+      links: [{ label: 'doodlebound.co', url: 'https://doodlebound.co/' }],
+    },
+    {
+      name: 'Sideline IQ',
+      kind: 'web',
+      platform: 'Web PWA | Capacitor iOS and Android builds',
+      description: 'Built a game that teaches players to coach 5v5 flag football.',
+      links: [{ label: 'Play at sidelineiq.live', url: 'https://sidelineiq.live/play/' }],
+    },
+    {
+      name: 'MeetingMinder',
+      kind: 'desktop',
+      platform: 'macOS | Swift | SwiftUI | In beta',
+      description: 'Built a menu bar app that reads Calendar.app events, shows full-screen meeting alerts, detects video call links, and uses a StoreKit freemium model.',
+      links: [],
+    },
+    {
+      name: 'Clean Slate',
+      kind: 'desktop',
+      platform: 'macOS | SwiftUI | Core Data | React Native | Node.js | Unpublished',
+      description: 'Built a daily-reset todo app for macOS with a React Native companion app and a Node sync server.',
+      links: [],
     },
   ],
   skills: [
