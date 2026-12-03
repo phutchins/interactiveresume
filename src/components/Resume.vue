@@ -72,7 +72,7 @@
           <template v-if="currentVersion.sections.projects">
             <section class="projects">
               <h2>MOBILE APPS</h2>
-              <p class="section-intro">Published iOS apps and Android development</p>
+              <p class="section-intro">Published iOS and Android apps</p>
               <ProjectsSection :projects="currentVersion.content.projects.filter(project => project.kind === 'mobile')" />
             </section>
             <section class="projects">
