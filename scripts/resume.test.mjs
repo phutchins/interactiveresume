@@ -32,12 +32,13 @@ test('default resume renders current work, portfolio, education, and the approve
   const html = await render()
   for (const text of ['Creative Glu', 'IPC - Interplanetary Consensus', 'DFM Data Corp., Inc.',
     'May 2026 - Present', 'May 2025 - April 2026', 'October 2023 - May 2025',
-    'March 2020 - June 2020', 'outside business hours', 'Android | Unpublished',
+    'March 2020 - June 2020', 'outside business hours',
     'Limited project experience', 'no degree.', 'MacroTracker by Reciplan', 'Paper Games Retro',
     'Joker &amp; Tile', 'My Wife', 'MyCloset', 'In beta', 'Pencil', 'Doodlebound', 'Sideline IQ',
     'DESKTOP APPS', 'MeetingMinder', 'Clean Slate']) {
     assert.ok(html.includes(text), `Missing approved content: ${text}`)
   }
+  assert.ok(!html.includes('Android Productivity App'))
   assert.ok(!html.includes('STRENGTHS'))
   assert.ok(!html.includes('stealth startup'))
   assert.ok(!html.includes('Resume-2025.pdf'))

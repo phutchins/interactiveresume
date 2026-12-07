@@ -257,13 +257,6 @@ export const resumeContent: Content = {
       links: [],
     },
     {
-      name: 'Android Productivity App',
-      kind: 'mobile',
-      platform: 'Android | Unpublished',
-      description: 'Built a todo and productivity application for Android, alongside other independent Android apps.',
-      links: [],
-    },
-    {
       name: 'ReciPlan',
       kind: 'web',
       platform: 'Mobile-first meal planning web application',
