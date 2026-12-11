@@ -1,5 +1,8 @@
 <template>
   <div>
+    <a :href="currentVersion.content.profile.website" class="home-link" aria-label="Back to phutchins.com">
+      <span aria-hidden="true">←</span> {{ currentVersion.content.profile.website.replace(/^https?:\/\//, '').replace(/\/$/, '') }}
+    </a>
     <div class="actions">
       <a :href="currentVersion.content.profile.resumePdf" download class="download-btn" title="Download Resume PDF" aria-label="Download resume PDF">
         <font-awesome-icon :icon="['fas', 'file-pdf']" />
@@ -182,6 +185,34 @@ const emit = defineEmits<{ (e: 'toggle-dark-mode'): void }>()
   align-items: center;
   gap: 1rem;
   z-index: 100;
+}
+
+.home-link {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 100;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2rem;
+  padding: 0 0.75rem;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  color: var(--text-color);
+  font-size: 0.85rem;
+  text-decoration: none;
+  opacity: 0.8;
+  transition: opacity 0.2s ease;
+
+  &:hover,
+  &:focus-visible {
+    opacity: 1;
+  }
+
+  @media print {
+    display: none;
+  }
 }
 
 .resume {
@@ -478,6 +509,11 @@ section {
   .actions {
     top: 0.5rem;
     right: 0.5rem;
+  }
+
+  .home-link {
+    top: 0.5rem;
+    left: 0.5rem;
   }
 }
 
